@@ -1,0 +1,2963 @@
+[
+ {
+  "family": "Arial",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 874,
+  "file": "arial-400-874-2dd7294c0caf.woff2"
+ },
+ {
+  "family": "Arial",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "arial-400-1250-39318c9d2736.woff2"
+ },
+ {
+  "family": "Arial",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "arial-400-1251-1172ed35bcb3.woff2"
+ },
+ {
+  "family": "Arial",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "arial-400-1252-9d909e0db777.woff2"
+ },
+ {
+  "family": "Arial",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "arial-400-1253-bbfa63a3b0e8.woff2"
+ },
+ {
+  "family": "Arial",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "arial-400-1254-f1e59c9876e1.woff2"
+ },
+ {
+  "family": "Arial",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "arial-400-1255-2e43a757ce66.woff2"
+ },
+ {
+  "family": "Arial",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "arial-400-1256-b8020ccd96ce.woff2"
+ },
+ {
+  "family": "Arial",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "arial-400-1257-02fba4fba489.woff2"
+ },
+ {
+  "family": "Arial",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "arial-400-1258-5b30d9c2c083.woff2"
+ },
+ {
+  "family": "Arial",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 874,
+  "file": "arial-700-874-ee207a4a1c77.woff2"
+ },
+ {
+  "family": "Arial",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "arial-700-1250-c65a41d874fc.woff2"
+ },
+ {
+  "family": "Arial",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "arial-700-1251-cadbf2a15f34.woff2"
+ },
+ {
+  "family": "Arial",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "arial-700-1252-6d4331e57e90.woff2"
+ },
+ {
+  "family": "Arial",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "arial-700-1253-cf1e016b3a5b.woff2"
+ },
+ {
+  "family": "Arial",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "arial-700-1254-2c4a5efe70a2.woff2"
+ },
+ {
+  "family": "Arial",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "arial-700-1255-29748e50b7bf.woff2"
+ },
+ {
+  "family": "Arial",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "arial-700-1256-ace4a6f982e5.woff2"
+ },
+ {
+  "family": "Arial",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "arial-700-1257-8885b048efa8.woff2"
+ },
+ {
+  "family": "Arial",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "arial-700-1258-0164bb0e1882.woff2"
+ },
+ {
+  "family": "Arial Black",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 874,
+  "file": "arial-black-400-874-a1b3d5728473.woff2"
+ },
+ {
+  "family": "Arial Black",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "arial-black-400-1250-ce7e6d953a79.woff2"
+ },
+ {
+  "family": "Arial Black",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "arial-black-400-1251-1a5befcb7b07.woff2"
+ },
+ {
+  "family": "Arial Black",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "arial-black-400-1252-6a775cbc2126.woff2"
+ },
+ {
+  "family": "Arial Black",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "arial-black-400-1253-395303867ec0.woff2"
+ },
+ {
+  "family": "Arial Black",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "arial-black-400-1254-5f7154c5f5db.woff2"
+ },
+ {
+  "family": "Arial Black",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "arial-black-400-1255-645c1414c671.woff2"
+ },
+ {
+  "family": "Arial Black",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "arial-black-400-1256-2d4d2e128741.woff2"
+ },
+ {
+  "family": "Arial Black",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "arial-black-400-1257-0cf4d76d37d3.woff2"
+ },
+ {
+  "family": "Arial Black",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "arial-black-400-1258-fa3569509c22.woff2"
+ },
+ {
+  "family": "Calibri",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 874,
+  "file": "calibri-400-874-edb7f51852a1.woff2"
+ },
+ {
+  "family": "Calibri",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "calibri-400-1250-f1541eb105d2.woff2"
+ },
+ {
+  "family": "Calibri",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "calibri-400-1251-e7f103f2678e.woff2"
+ },
+ {
+  "family": "Calibri",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "calibri-400-1252-8559114dd04c.woff2"
+ },
+ {
+  "family": "Calibri",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "calibri-400-1253-c58b202973a5.woff2"
+ },
+ {
+  "family": "Calibri",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "calibri-400-1254-9a924b60118f.woff2"
+ },
+ {
+  "family": "Calibri",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "calibri-400-1255-8d465b4fd5d5.woff2"
+ },
+ {
+  "family": "Calibri",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "calibri-400-1256-9431c0a3d570.woff2"
+ },
+ {
+  "family": "Calibri",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "calibri-400-1257-4f333c456090.woff2"
+ },
+ {
+  "family": "Calibri",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "calibri-400-1258-367a03f7bdfd.woff2"
+ },
+ {
+  "family": "Calibri",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 874,
+  "file": "calibri-700-874-1595e4901046.woff2"
+ },
+ {
+  "family": "Calibri",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "calibri-700-1250-6b69fc1e09cb.woff2"
+ },
+ {
+  "family": "Calibri",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "calibri-700-1251-6a186205c2b4.woff2"
+ },
+ {
+  "family": "Calibri",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "calibri-700-1252-8cf6c5f2226e.woff2"
+ },
+ {
+  "family": "Calibri",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "calibri-700-1253-9f7d35a6bd6a.woff2"
+ },
+ {
+  "family": "Calibri",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "calibri-700-1254-6159a2a82c9b.woff2"
+ },
+ {
+  "family": "Calibri",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "calibri-700-1255-46d59a440413.woff2"
+ },
+ {
+  "family": "Calibri",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "calibri-700-1256-bde7e3cf493b.woff2"
+ },
+ {
+  "family": "Calibri",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "calibri-700-1257-f6e4a0e19c27.woff2"
+ },
+ {
+  "family": "Calibri",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "calibri-700-1258-4dcd598bacfb.woff2"
+ },
+ {
+  "family": "Candara",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 874,
+  "file": "candara-400-874-f3c9a8321491.woff2"
+ },
+ {
+  "family": "Candara",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "candara-400-1250-ea9411b900ac.woff2"
+ },
+ {
+  "family": "Candara",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "candara-400-1251-ea4a99de4ee4.woff2"
+ },
+ {
+  "family": "Candara",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "candara-400-1252-8ff50cd1621a.woff2"
+ },
+ {
+  "family": "Candara",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "candara-400-1253-7d411ce201c5.woff2"
+ },
+ {
+  "family": "Candara",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "candara-400-1254-490b572d58b9.woff2"
+ },
+ {
+  "family": "Candara",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "candara-400-1255-c47ee80ac3fe.woff2"
+ },
+ {
+  "family": "Candara",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "candara-400-1256-7545c5629337.woff2"
+ },
+ {
+  "family": "Candara",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "candara-400-1257-e9c8468ba101.woff2"
+ },
+ {
+  "family": "Candara",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "candara-400-1258-08f0998e505a.woff2"
+ },
+ {
+  "family": "Candara",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 874,
+  "file": "candara-700-874-21d6a2660252.woff2"
+ },
+ {
+  "family": "Candara",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "candara-700-1250-28b6000b327e.woff2"
+ },
+ {
+  "family": "Candara",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "candara-700-1251-7ae5bce41225.woff2"
+ },
+ {
+  "family": "Candara",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "candara-700-1252-dc2772448f2e.woff2"
+ },
+ {
+  "family": "Candara",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "candara-700-1253-200cb308f703.woff2"
+ },
+ {
+  "family": "Candara",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "candara-700-1254-25c885765384.woff2"
+ },
+ {
+  "family": "Candara",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "candara-700-1255-27854a9d2555.woff2"
+ },
+ {
+  "family": "Candara",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "candara-700-1256-808df90cad47.woff2"
+ },
+ {
+  "family": "Candara",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "candara-700-1257-3b4f7c02741b.woff2"
+ },
+ {
+  "family": "Candara",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "candara-700-1258-6c13e98d40b5.woff2"
+ },
+ {
+  "family": "Comic Sans MS",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 874,
+  "file": "comic-sans-ms-400-874-d8f58ca8018c.woff2"
+ },
+ {
+  "family": "Comic Sans MS",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "comic-sans-ms-400-1250-21c5b1c4e196.woff2"
+ },
+ {
+  "family": "Comic Sans MS",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "comic-sans-ms-400-1251-7214a2779a8e.woff2"
+ },
+ {
+  "family": "Comic Sans MS",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "comic-sans-ms-400-1252-eb5f8f573074.woff2"
+ },
+ {
+  "family": "Comic Sans MS",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "comic-sans-ms-400-1253-338bb1a42e49.woff2"
+ },
+ {
+  "family": "Comic Sans MS",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "comic-sans-ms-400-1254-7c9fa2de9710.woff2"
+ },
+ {
+  "family": "Comic Sans MS",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "comic-sans-ms-400-1255-0a4d0b8bd9c3.woff2"
+ },
+ {
+  "family": "Comic Sans MS",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "comic-sans-ms-400-1256-f7ce5b84c746.woff2"
+ },
+ {
+  "family": "Comic Sans MS",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "comic-sans-ms-400-1257-45dc8b3f189c.woff2"
+ },
+ {
+  "family": "Comic Sans MS",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "comic-sans-ms-400-1258-0c7bfe50c72d.woff2"
+ },
+ {
+  "family": "Comic Sans MS",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 874,
+  "file": "comic-sans-ms-700-874-003263a81542.woff2"
+ },
+ {
+  "family": "Comic Sans MS",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "comic-sans-ms-700-1250-9c07729565e6.woff2"
+ },
+ {
+  "family": "Comic Sans MS",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "comic-sans-ms-700-1251-052b793d801d.woff2"
+ },
+ {
+  "family": "Comic Sans MS",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "comic-sans-ms-700-1252-0602ba1502ee.woff2"
+ },
+ {
+  "family": "Comic Sans MS",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "comic-sans-ms-700-1253-a9347ae3abab.woff2"
+ },
+ {
+  "family": "Comic Sans MS",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "comic-sans-ms-700-1254-e22b5f036f99.woff2"
+ },
+ {
+  "family": "Comic Sans MS",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "comic-sans-ms-700-1255-8c29df469f5e.woff2"
+ },
+ {
+  "family": "Comic Sans MS",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "comic-sans-ms-700-1256-70f439e5d350.woff2"
+ },
+ {
+  "family": "Comic Sans MS",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "comic-sans-ms-700-1257-602604f326bd.woff2"
+ },
+ {
+  "family": "Comic Sans MS",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "comic-sans-ms-700-1258-43cc44a03a59.woff2"
+ },
+ {
+  "family": "Consolas",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 874,
+  "file": "consolas-400-874-1b57dccc5fee.woff2"
+ },
+ {
+  "family": "Consolas",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "consolas-400-1250-905f872eb4e0.woff2"
+ },
+ {
+  "family": "Consolas",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "consolas-400-1251-45efa6ac5528.woff2"
+ },
+ {
+  "family": "Consolas",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "consolas-400-1252-55e64eac8761.woff2"
+ },
+ {
+  "family": "Consolas",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "consolas-400-1253-3e508fa8113e.woff2"
+ },
+ {
+  "family": "Consolas",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "consolas-400-1254-8d2eab1d7229.woff2"
+ },
+ {
+  "family": "Consolas",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "consolas-400-1255-edfe691c026c.woff2"
+ },
+ {
+  "family": "Consolas",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "consolas-400-1256-e59592da373c.woff2"
+ },
+ {
+  "family": "Consolas",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "consolas-400-1257-9cd58605f47a.woff2"
+ },
+ {
+  "family": "Consolas",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "consolas-400-1258-defbb7dd75ca.woff2"
+ },
+ {
+  "family": "Consolas",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 874,
+  "file": "consolas-700-874-cc97711746aa.woff2"
+ },
+ {
+  "family": "Consolas",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "consolas-700-1250-a28f432b988c.woff2"
+ },
+ {
+  "family": "Consolas",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "consolas-700-1251-41ce1d270d73.woff2"
+ },
+ {
+  "family": "Consolas",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "consolas-700-1252-c4a8e2fce1a4.woff2"
+ },
+ {
+  "family": "Consolas",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "consolas-700-1253-a4537dd695d8.woff2"
+ },
+ {
+  "family": "Consolas",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "consolas-700-1254-135e6d4b84d3.woff2"
+ },
+ {
+  "family": "Consolas",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "consolas-700-1255-f048ff915aec.woff2"
+ },
+ {
+  "family": "Consolas",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "consolas-700-1256-c044d58b992a.woff2"
+ },
+ {
+  "family": "Consolas",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "consolas-700-1257-b4dce2d2e4c9.woff2"
+ },
+ {
+  "family": "Consolas",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "consolas-700-1258-3bd38cfdb636.woff2"
+ },
+ {
+  "family": "Constantia",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 874,
+  "file": "constantia-400-874-ae4092ecc1d5.woff2"
+ },
+ {
+  "family": "Constantia",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "constantia-400-1250-b4af9caa1293.woff2"
+ },
+ {
+  "family": "Constantia",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "constantia-400-1251-e559de50e857.woff2"
+ },
+ {
+  "family": "Constantia",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "constantia-400-1252-dd40c73c406e.woff2"
+ },
+ {
+  "family": "Constantia",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "constantia-400-1253-0445b27b67c2.woff2"
+ },
+ {
+  "family": "Constantia",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "constantia-400-1254-028d10479425.woff2"
+ },
+ {
+  "family": "Constantia",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "constantia-400-1255-5693e715e541.woff2"
+ },
+ {
+  "family": "Constantia",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "constantia-400-1256-aaa6fc6f7fdb.woff2"
+ },
+ {
+  "family": "Constantia",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "constantia-400-1257-952533baa87e.woff2"
+ },
+ {
+  "family": "Constantia",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "constantia-400-1258-86b08700eaaa.woff2"
+ },
+ {
+  "family": "Constantia",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 874,
+  "file": "constantia-700-874-205c1d317614.woff2"
+ },
+ {
+  "family": "Constantia",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "constantia-700-1250-ccc87a80a9e2.woff2"
+ },
+ {
+  "family": "Constantia",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "constantia-700-1251-27d0082e030e.woff2"
+ },
+ {
+  "family": "Constantia",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "constantia-700-1252-49aa7148a9fe.woff2"
+ },
+ {
+  "family": "Constantia",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "constantia-700-1253-358902606542.woff2"
+ },
+ {
+  "family": "Constantia",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "constantia-700-1254-5566038caf77.woff2"
+ },
+ {
+  "family": "Constantia",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "constantia-700-1255-a3a439876a2a.woff2"
+ },
+ {
+  "family": "Constantia",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "constantia-700-1256-d035359f346b.woff2"
+ },
+ {
+  "family": "Constantia",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "constantia-700-1257-40bb99255837.woff2"
+ },
+ {
+  "family": "Constantia",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "constantia-700-1258-871cb7b6595c.woff2"
+ },
+ {
+  "family": "Corbel",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 874,
+  "file": "corbel-400-874-93133c488bd3.woff2"
+ },
+ {
+  "family": "Corbel",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "corbel-400-1250-13572dd58d1b.woff2"
+ },
+ {
+  "family": "Corbel",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "corbel-400-1251-fc508f9e7fb0.woff2"
+ },
+ {
+  "family": "Corbel",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "corbel-400-1252-715c3bf4b8b2.woff2"
+ },
+ {
+  "family": "Corbel",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "corbel-400-1253-e1cb4f56efec.woff2"
+ },
+ {
+  "family": "Corbel",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "corbel-400-1254-dd76490e1487.woff2"
+ },
+ {
+  "family": "Corbel",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "corbel-400-1255-190e26721cf0.woff2"
+ },
+ {
+  "family": "Corbel",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "corbel-400-1256-4a0ee4e2512c.woff2"
+ },
+ {
+  "family": "Corbel",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "corbel-400-1257-2b5d21580085.woff2"
+ },
+ {
+  "family": "Corbel",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "corbel-400-1258-9656b3604efb.woff2"
+ },
+ {
+  "family": "Corbel",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 874,
+  "file": "corbel-700-874-8b146152a83d.woff2"
+ },
+ {
+  "family": "Corbel",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "corbel-700-1250-06a368db328b.woff2"
+ },
+ {
+  "family": "Corbel",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "corbel-700-1251-7c1ef8de5e18.woff2"
+ },
+ {
+  "family": "Corbel",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "corbel-700-1252-37000ffd2293.woff2"
+ },
+ {
+  "family": "Corbel",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "corbel-700-1253-201f0ffd72ee.woff2"
+ },
+ {
+  "family": "Corbel",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "corbel-700-1254-39f5303e61f3.woff2"
+ },
+ {
+  "family": "Corbel",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "corbel-700-1255-6f697c8fcca5.woff2"
+ },
+ {
+  "family": "Corbel",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "corbel-700-1256-10425fe84460.woff2"
+ },
+ {
+  "family": "Corbel",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "corbel-700-1257-50f6a8307e60.woff2"
+ },
+ {
+  "family": "Corbel",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "corbel-700-1258-57dca0b89dfb.woff2"
+ },
+ {
+  "family": "Courier New",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 874,
+  "file": "courier-new-400-874-fb63b4deef08.woff2"
+ },
+ {
+  "family": "Courier New",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "courier-new-400-1250-b3da5973cc5d.woff2"
+ },
+ {
+  "family": "Courier New",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "courier-new-400-1251-13ea275520cf.woff2"
+ },
+ {
+  "family": "Courier New",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "courier-new-400-1252-604621295e44.woff2"
+ },
+ {
+  "family": "Courier New",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "courier-new-400-1253-51380df552c2.woff2"
+ },
+ {
+  "family": "Courier New",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "courier-new-400-1254-9c30f6fb1570.woff2"
+ },
+ {
+  "family": "Courier New",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "courier-new-400-1255-d6f2ad11966b.woff2"
+ },
+ {
+  "family": "Courier New",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "courier-new-400-1256-f92da71729c1.woff2"
+ },
+ {
+  "family": "Courier New",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "courier-new-400-1257-458d0c28934a.woff2"
+ },
+ {
+  "family": "Courier New",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "courier-new-400-1258-9a63b6d00246.woff2"
+ },
+ {
+  "family": "Courier New",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 874,
+  "file": "courier-new-700-874-efb92beeb37e.woff2"
+ },
+ {
+  "family": "Courier New",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "courier-new-700-1250-38d302b21cba.woff2"
+ },
+ {
+  "family": "Courier New",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "courier-new-700-1251-4eb4c0a13113.woff2"
+ },
+ {
+  "family": "Courier New",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "courier-new-700-1252-c72aae1184c7.woff2"
+ },
+ {
+  "family": "Courier New",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "courier-new-700-1253-ac144fa9667b.woff2"
+ },
+ {
+  "family": "Courier New",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "courier-new-700-1254-3ae9f5d9a6ee.woff2"
+ },
+ {
+  "family": "Courier New",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "courier-new-700-1255-b92e3ebeb02a.woff2"
+ },
+ {
+  "family": "Courier New",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "courier-new-700-1256-5b850a09b056.woff2"
+ },
+ {
+  "family": "Courier New",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "courier-new-700-1257-7bf59af260a4.woff2"
+ },
+ {
+  "family": "Courier New",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "courier-new-700-1258-172b4bfb8a63.woff2"
+ },
+ {
+  "family": "Franklin Gothic Medium",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 874,
+  "file": "franklin-gothic-medium-400-874-e745efa71d86.woff2"
+ },
+ {
+  "family": "Franklin Gothic Medium",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "franklin-gothic-medium-400-1250-4586d6c75b3e.woff2"
+ },
+ {
+  "family": "Franklin Gothic Medium",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "franklin-gothic-medium-400-1251-939bddf49257.woff2"
+ },
+ {
+  "family": "Franklin Gothic Medium",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "franklin-gothic-medium-400-1252-e24c2bbabe23.woff2"
+ },
+ {
+  "family": "Franklin Gothic Medium",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "franklin-gothic-medium-400-1253-0f6b329b1ac4.woff2"
+ },
+ {
+  "family": "Franklin Gothic Medium",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "franklin-gothic-medium-400-1254-2953e0e025ba.woff2"
+ },
+ {
+  "family": "Franklin Gothic Medium",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "franklin-gothic-medium-400-1255-e1602e9f994a.woff2"
+ },
+ {
+  "family": "Franklin Gothic Medium",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "franklin-gothic-medium-400-1256-f59884bc579e.woff2"
+ },
+ {
+  "family": "Franklin Gothic Medium",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "franklin-gothic-medium-400-1257-0cbe1ec3cea8.woff2"
+ },
+ {
+  "family": "Franklin Gothic Medium",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "franklin-gothic-medium-400-1258-b559dbe971fd.woff2"
+ },
+ {
+  "family": "Gabriola",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 874,
+  "file": "gabriola-400-874-b92de4db2fc7.woff2"
+ },
+ {
+  "family": "Gabriola",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "gabriola-400-1250-8724a302820e.woff2"
+ },
+ {
+  "family": "Gabriola",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "gabriola-400-1251-63c6627bd75e.woff2"
+ },
+ {
+  "family": "Gabriola",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "gabriola-400-1252-83ffbc89ee2a.woff2"
+ },
+ {
+  "family": "Gabriola",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "gabriola-400-1253-d6faa3047e27.woff2"
+ },
+ {
+  "family": "Gabriola",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "gabriola-400-1254-46c9ad77ca69.woff2"
+ },
+ {
+  "family": "Gabriola",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "gabriola-400-1255-c6a2d62dc9d0.woff2"
+ },
+ {
+  "family": "Gabriola",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "gabriola-400-1256-bffd9aa82efb.woff2"
+ },
+ {
+  "family": "Gabriola",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "gabriola-400-1257-ea3fb86c1785.woff2"
+ },
+ {
+  "family": "Gabriola",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "gabriola-400-1258-a733d1bf6eb4.woff2"
+ },
+ {
+  "family": "Georgia",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 874,
+  "file": "georgia-400-874-a60405ccb512.woff2"
+ },
+ {
+  "family": "Georgia",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "georgia-400-1250-7efd0c78e2d2.woff2"
+ },
+ {
+  "family": "Georgia",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "georgia-400-1251-c56194d46e73.woff2"
+ },
+ {
+  "family": "Georgia",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "georgia-400-1252-18a0a28e32d6.woff2"
+ },
+ {
+  "family": "Georgia",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "georgia-400-1253-cb7e5f67316a.woff2"
+ },
+ {
+  "family": "Georgia",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "georgia-400-1254-0cc8ff622eb9.woff2"
+ },
+ {
+  "family": "Georgia",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "georgia-400-1255-228a9fd40f95.woff2"
+ },
+ {
+  "family": "Georgia",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "georgia-400-1256-c03bba45091b.woff2"
+ },
+ {
+  "family": "Georgia",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "georgia-400-1257-d0995c074688.woff2"
+ },
+ {
+  "family": "Georgia",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "georgia-400-1258-24b6d4e2d631.woff2"
+ },
+ {
+  "family": "Georgia",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 874,
+  "file": "georgia-700-874-3b5a00c1332e.woff2"
+ },
+ {
+  "family": "Georgia",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "georgia-700-1250-6c1f6b7211fb.woff2"
+ },
+ {
+  "family": "Georgia",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "georgia-700-1251-afef76abc7da.woff2"
+ },
+ {
+  "family": "Georgia",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "georgia-700-1252-8e3bd62eabe7.woff2"
+ },
+ {
+  "family": "Georgia",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "georgia-700-1253-227a7df5989c.woff2"
+ },
+ {
+  "family": "Georgia",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "georgia-700-1254-ce336b383c68.woff2"
+ },
+ {
+  "family": "Georgia",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "georgia-700-1255-e304ff59099e.woff2"
+ },
+ {
+  "family": "Georgia",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "georgia-700-1256-7d6de8eb63d4.woff2"
+ },
+ {
+  "family": "Georgia",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "georgia-700-1257-4573964a426f.woff2"
+ },
+ {
+  "family": "Georgia",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "georgia-700-1258-d9914218a5bf.woff2"
+ },
+ {
+  "family": "Impact",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 874,
+  "file": "impact-400-874-5d07f3bcc26b.woff2"
+ },
+ {
+  "family": "Impact",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "impact-400-1250-9578169d0853.woff2"
+ },
+ {
+  "family": "Impact",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "impact-400-1251-977ab63d92a3.woff2"
+ },
+ {
+  "family": "Impact",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "impact-400-1252-c9ee991ecedf.woff2"
+ },
+ {
+  "family": "Impact",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "impact-400-1253-1140ec04816b.woff2"
+ },
+ {
+  "family": "Impact",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "impact-400-1254-8070db9630ed.woff2"
+ },
+ {
+  "family": "Impact",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "impact-400-1255-0a27dfe24226.woff2"
+ },
+ {
+  "family": "Impact",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "impact-400-1256-eff3c9ca1493.woff2"
+ },
+ {
+  "family": "Impact",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "impact-400-1257-e039fa953d7f.woff2"
+ },
+ {
+  "family": "Impact",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "impact-400-1258-a4c1d3b26b7b.woff2"
+ },
+ {
+  "family": "Lucida Console",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 874,
+  "file": "lucida-console-400-874-482353455406.woff2"
+ },
+ {
+  "family": "Lucida Console",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "lucida-console-400-1250-e13d8c354447.woff2"
+ },
+ {
+  "family": "Lucida Console",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "lucida-console-400-1251-aa26c0ae35dc.woff2"
+ },
+ {
+  "family": "Lucida Console",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "lucida-console-400-1252-5251547ce8bb.woff2"
+ },
+ {
+  "family": "Lucida Console",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "lucida-console-400-1253-c824be47584a.woff2"
+ },
+ {
+  "family": "Lucida Console",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "lucida-console-400-1254-fc930f520315.woff2"
+ },
+ {
+  "family": "Lucida Console",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "lucida-console-400-1255-145350b25afe.woff2"
+ },
+ {
+  "family": "Lucida Console",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "lucida-console-400-1256-e1613089b919.woff2"
+ },
+ {
+  "family": "Lucida Console",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "lucida-console-400-1257-7609cf75c5e0.woff2"
+ },
+ {
+  "family": "Lucida Console",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "lucida-console-400-1258-741d670fa7b5.woff2"
+ },
+ {
+  "family": "Lucida Sans Unicode",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 874,
+  "file": "lucida-sans-unicode-400-874-9c5e47ebec76.woff2"
+ },
+ {
+  "family": "Lucida Sans Unicode",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "lucida-sans-unicode-400-1250-986095631e8c.woff2"
+ },
+ {
+  "family": "Lucida Sans Unicode",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "lucida-sans-unicode-400-1251-a041c5f24448.woff2"
+ },
+ {
+  "family": "Lucida Sans Unicode",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "lucida-sans-unicode-400-1252-a0117e81bb06.woff2"
+ },
+ {
+  "family": "Lucida Sans Unicode",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "lucida-sans-unicode-400-1253-6af6590a85c4.woff2"
+ },
+ {
+  "family": "Lucida Sans Unicode",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "lucida-sans-unicode-400-1254-fcb7e3ac4119.woff2"
+ },
+ {
+  "family": "Lucida Sans Unicode",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "lucida-sans-unicode-400-1255-b79c1294597f.woff2"
+ },
+ {
+  "family": "Lucida Sans Unicode",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "lucida-sans-unicode-400-1256-844a3375ebb2.woff2"
+ },
+ {
+  "family": "Lucida Sans Unicode",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "lucida-sans-unicode-400-1257-7c56173b90d3.woff2"
+ },
+ {
+  "family": "Lucida Sans Unicode",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "lucida-sans-unicode-400-1258-155392ea7f38.woff2"
+ },
+ {
+  "family": "Microsoft Sans Serif",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 874,
+  "file": "microsoft-sans-serif-400-874-908eea3746e1.woff2"
+ },
+ {
+  "family": "Microsoft Sans Serif",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "microsoft-sans-serif-400-1250-81fcb1547012.woff2"
+ },
+ {
+  "family": "Microsoft Sans Serif",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "microsoft-sans-serif-400-1251-4da52dab06c4.woff2"
+ },
+ {
+  "family": "Microsoft Sans Serif",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "microsoft-sans-serif-400-1252-39f28b85596d.woff2"
+ },
+ {
+  "family": "Microsoft Sans Serif",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "microsoft-sans-serif-400-1253-8b36ea670143.woff2"
+ },
+ {
+  "family": "Microsoft Sans Serif",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "microsoft-sans-serif-400-1254-87446c3609e0.woff2"
+ },
+ {
+  "family": "Microsoft Sans Serif",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "microsoft-sans-serif-400-1255-ff0dd9148764.woff2"
+ },
+ {
+  "family": "Microsoft Sans Serif",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "microsoft-sans-serif-400-1256-143c1af39c1d.woff2"
+ },
+ {
+  "family": "Microsoft Sans Serif",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "microsoft-sans-serif-400-1257-e13c4b9f289b.woff2"
+ },
+ {
+  "family": "Microsoft Sans Serif",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "microsoft-sans-serif-400-1258-72131966571b.woff2"
+ },
+ {
+  "family": "Palatino Linotype",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 874,
+  "file": "palatino-linotype-400-874-3b17d5423900.woff2"
+ },
+ {
+  "family": "Palatino Linotype",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "palatino-linotype-400-1250-d344ca028fcf.woff2"
+ },
+ {
+  "family": "Palatino Linotype",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "palatino-linotype-400-1251-2442ddef0790.woff2"
+ },
+ {
+  "family": "Palatino Linotype",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "palatino-linotype-400-1252-ed41120f26ec.woff2"
+ },
+ {
+  "family": "Palatino Linotype",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "palatino-linotype-400-1253-7ffeca99f35a.woff2"
+ },
+ {
+  "family": "Palatino Linotype",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "palatino-linotype-400-1254-266835d74328.woff2"
+ },
+ {
+  "family": "Palatino Linotype",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "palatino-linotype-400-1255-36d68d9117da.woff2"
+ },
+ {
+  "family": "Palatino Linotype",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "palatino-linotype-400-1256-4c89ad8cd9ab.woff2"
+ },
+ {
+  "family": "Palatino Linotype",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "palatino-linotype-400-1257-00917a0f6870.woff2"
+ },
+ {
+  "family": "Palatino Linotype",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "palatino-linotype-400-1258-b1c60590464c.woff2"
+ },
+ {
+  "family": "Palatino Linotype",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 874,
+  "file": "palatino-linotype-700-874-ee2c6512d7ed.woff2"
+ },
+ {
+  "family": "Palatino Linotype",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "palatino-linotype-700-1250-347c9080bff8.woff2"
+ },
+ {
+  "family": "Palatino Linotype",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "palatino-linotype-700-1251-c4c81c674218.woff2"
+ },
+ {
+  "family": "Palatino Linotype",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "palatino-linotype-700-1252-d8670eb9413f.woff2"
+ },
+ {
+  "family": "Palatino Linotype",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "palatino-linotype-700-1253-cb40979f9156.woff2"
+ },
+ {
+  "family": "Palatino Linotype",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "palatino-linotype-700-1254-599871fe91ad.woff2"
+ },
+ {
+  "family": "Palatino Linotype",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "palatino-linotype-700-1255-e2881f39bf19.woff2"
+ },
+ {
+  "family": "Palatino Linotype",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "palatino-linotype-700-1256-1a893d7ae470.woff2"
+ },
+ {
+  "family": "Palatino Linotype",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "palatino-linotype-700-1257-e518efe9da28.woff2"
+ },
+ {
+  "family": "Palatino Linotype",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "palatino-linotype-700-1258-6cb73f6777e1.woff2"
+ },
+ {
+  "family": "Segoe Print",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 874,
+  "file": "segoe-print-400-874-6db715ebad2a.woff2"
+ },
+ {
+  "family": "Segoe Print",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "segoe-print-400-1250-46f9ed687452.woff2"
+ },
+ {
+  "family": "Segoe Print",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "segoe-print-400-1251-0a281d32d404.woff2"
+ },
+ {
+  "family": "Segoe Print",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "segoe-print-400-1252-fa06b6df17a9.woff2"
+ },
+ {
+  "family": "Segoe Print",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "segoe-print-400-1253-db5e4f68e286.woff2"
+ },
+ {
+  "family": "Segoe Print",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "segoe-print-400-1254-d3b911fd01d2.woff2"
+ },
+ {
+  "family": "Segoe Print",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "segoe-print-400-1255-25e92e1b3701.woff2"
+ },
+ {
+  "family": "Segoe Print",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "segoe-print-400-1256-299e6014cd5a.woff2"
+ },
+ {
+  "family": "Segoe Print",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "segoe-print-400-1257-4e654ebeeb35.woff2"
+ },
+ {
+  "family": "Segoe Print",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "segoe-print-400-1258-659fb9a3cf49.woff2"
+ },
+ {
+  "family": "Segoe Print",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 874,
+  "file": "segoe-print-700-874-09bcfea348b3.woff2"
+ },
+ {
+  "family": "Segoe Print",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "segoe-print-700-1250-e6e517ab2179.woff2"
+ },
+ {
+  "family": "Segoe Print",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "segoe-print-700-1251-23cd1ebce5f8.woff2"
+ },
+ {
+  "family": "Segoe Print",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "segoe-print-700-1252-7f10bb8d8233.woff2"
+ },
+ {
+  "family": "Segoe Print",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "segoe-print-700-1253-415491322432.woff2"
+ },
+ {
+  "family": "Segoe Print",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "segoe-print-700-1254-0bb8d95d4202.woff2"
+ },
+ {
+  "family": "Segoe Print",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "segoe-print-700-1255-967ff57aad53.woff2"
+ },
+ {
+  "family": "Segoe Print",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "segoe-print-700-1256-b7bffe5ff30a.woff2"
+ },
+ {
+  "family": "Segoe Print",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "segoe-print-700-1257-bce8577deb5e.woff2"
+ },
+ {
+  "family": "Segoe Print",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "segoe-print-700-1258-a92fa7355f69.woff2"
+ },
+ {
+  "family": "Segoe Script",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 874,
+  "file": "segoe-script-400-874-c2a025ce3286.woff2"
+ },
+ {
+  "family": "Segoe Script",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "segoe-script-400-1250-56db42c77d8d.woff2"
+ },
+ {
+  "family": "Segoe Script",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "segoe-script-400-1251-b6bb9df60566.woff2"
+ },
+ {
+  "family": "Segoe Script",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "segoe-script-400-1252-6361df261812.woff2"
+ },
+ {
+  "family": "Segoe Script",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "segoe-script-400-1253-97a61836db77.woff2"
+ },
+ {
+  "family": "Segoe Script",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "segoe-script-400-1254-cc3d871ff60b.woff2"
+ },
+ {
+  "family": "Segoe Script",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "segoe-script-400-1255-b232d6578cd8.woff2"
+ },
+ {
+  "family": "Segoe Script",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "segoe-script-400-1256-ef40d3c608a1.woff2"
+ },
+ {
+  "family": "Segoe Script",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "segoe-script-400-1257-27f977e1fc0e.woff2"
+ },
+ {
+  "family": "Segoe Script",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "segoe-script-400-1258-ba11f759c1ac.woff2"
+ },
+ {
+  "family": "Segoe Script",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 874,
+  "file": "segoe-script-700-874-66ed1bb6e6b1.woff2"
+ },
+ {
+  "family": "Segoe Script",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "segoe-script-700-1250-ee5960dc4db0.woff2"
+ },
+ {
+  "family": "Segoe Script",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "segoe-script-700-1251-87385e0285ca.woff2"
+ },
+ {
+  "family": "Segoe Script",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "segoe-script-700-1252-0e0a8ba05a20.woff2"
+ },
+ {
+  "family": "Segoe Script",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "segoe-script-700-1253-bb8353b421c5.woff2"
+ },
+ {
+  "family": "Segoe Script",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "segoe-script-700-1254-cf30018ab686.woff2"
+ },
+ {
+  "family": "Segoe Script",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "segoe-script-700-1255-60219a8b8572.woff2"
+ },
+ {
+  "family": "Segoe Script",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "segoe-script-700-1256-96b932918af5.woff2"
+ },
+ {
+  "family": "Segoe Script",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "segoe-script-700-1257-acaeefcbdce2.woff2"
+ },
+ {
+  "family": "Segoe Script",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "segoe-script-700-1258-92919926e4b9.woff2"
+ },
+ {
+  "family": "Segoe UI",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 874,
+  "file": "segoe-ui-400-874-1c7319327c56.woff2"
+ },
+ {
+  "family": "Segoe UI",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "segoe-ui-400-1250-f9b2efb89f7f.woff2"
+ },
+ {
+  "family": "Segoe UI",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "segoe-ui-400-1251-b65204e4cc78.woff2"
+ },
+ {
+  "family": "Segoe UI",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "segoe-ui-400-1252-ff7d4a131f65.woff2"
+ },
+ {
+  "family": "Segoe UI",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "segoe-ui-400-1253-33219df32cbe.woff2"
+ },
+ {
+  "family": "Segoe UI",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "segoe-ui-400-1254-bd88bd65ab9c.woff2"
+ },
+ {
+  "family": "Segoe UI",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "segoe-ui-400-1255-6cab30549cd3.woff2"
+ },
+ {
+  "family": "Segoe UI",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "segoe-ui-400-1256-f27bf8cb2fe2.woff2"
+ },
+ {
+  "family": "Segoe UI",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "segoe-ui-400-1257-142b34e9e472.woff2"
+ },
+ {
+  "family": "Segoe UI",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "segoe-ui-400-1258-fa41820d131a.woff2"
+ },
+ {
+  "family": "Segoe UI",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 874,
+  "file": "segoe-ui-700-874-188c8681631c.woff2"
+ },
+ {
+  "family": "Segoe UI",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "segoe-ui-700-1250-16ec719f3389.woff2"
+ },
+ {
+  "family": "Segoe UI",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "segoe-ui-700-1251-ba7d265bd2a0.woff2"
+ },
+ {
+  "family": "Segoe UI",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "segoe-ui-700-1252-27d70367fcbc.woff2"
+ },
+ {
+  "family": "Segoe UI",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "segoe-ui-700-1253-237b12afeb17.woff2"
+ },
+ {
+  "family": "Segoe UI",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "segoe-ui-700-1254-16027ddfddcd.woff2"
+ },
+ {
+  "family": "Segoe UI",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "segoe-ui-700-1255-ec5483234623.woff2"
+ },
+ {
+  "family": "Segoe UI",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "segoe-ui-700-1256-d9270963f0a0.woff2"
+ },
+ {
+  "family": "Segoe UI",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "segoe-ui-700-1257-fdba058ffe73.woff2"
+ },
+ {
+  "family": "Segoe UI",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "segoe-ui-700-1258-b42b6377d9ae.woff2"
+ },
+ {
+  "family": "Segoe UI Symbol",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 874,
+  "file": "segoe-ui-symbol-400-874-ece74ff57f0f.woff2"
+ },
+ {
+  "family": "Segoe UI Symbol",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "segoe-ui-symbol-400-1250-8152b6c17f08.woff2"
+ },
+ {
+  "family": "Segoe UI Symbol",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "segoe-ui-symbol-400-1251-43088a35ffb9.woff2"
+ },
+ {
+  "family": "Segoe UI Symbol",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "segoe-ui-symbol-400-1252-f7e76adb27f7.woff2"
+ },
+ {
+  "family": "Segoe UI Symbol",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "segoe-ui-symbol-400-1253-0a59b8aac80e.woff2"
+ },
+ {
+  "family": "Segoe UI Symbol",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "segoe-ui-symbol-400-1254-02b3db98e005.woff2"
+ },
+ {
+  "family": "Segoe UI Symbol",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "segoe-ui-symbol-400-1255-215be4d8ecca.woff2"
+ },
+ {
+  "family": "Segoe UI Symbol",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "segoe-ui-symbol-400-1256-2c10f6c1061f.woff2"
+ },
+ {
+  "family": "Segoe UI Symbol",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "segoe-ui-symbol-400-1257-fc0bf00a4cda.woff2"
+ },
+ {
+  "family": "Segoe UI Symbol",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "segoe-ui-symbol-400-1258-52040dcf3c48.woff2"
+ },
+ {
+  "family": "Symbol",
+  "weight": 400,
+  "symbol": true,
+  "codePage": null,
+  "file": "symbol-400-084a6116662a.woff2"
+ },
+ {
+  "family": "Tahoma",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 874,
+  "file": "tahoma-400-874-12a1da57a807.woff2"
+ },
+ {
+  "family": "Tahoma",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "tahoma-400-1250-1ffe1de4a9e5.woff2"
+ },
+ {
+  "family": "Tahoma",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "tahoma-400-1251-4feafde1a207.woff2"
+ },
+ {
+  "family": "Tahoma",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "tahoma-400-1252-3839bd70f1be.woff2"
+ },
+ {
+  "family": "Tahoma",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "tahoma-400-1253-2d2020db339b.woff2"
+ },
+ {
+  "family": "Tahoma",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "tahoma-400-1254-46e3c29d03b0.woff2"
+ },
+ {
+  "family": "Tahoma",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "tahoma-400-1255-ace23a519b17.woff2"
+ },
+ {
+  "family": "Tahoma",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "tahoma-400-1256-07fe25f419fa.woff2"
+ },
+ {
+  "family": "Tahoma",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "tahoma-400-1257-d9ece5850461.woff2"
+ },
+ {
+  "family": "Tahoma",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "tahoma-400-1258-28406a3f82a4.woff2"
+ },
+ {
+  "family": "Tahoma",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 874,
+  "file": "tahoma-700-874-e8490a214fb1.woff2"
+ },
+ {
+  "family": "Tahoma",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "tahoma-700-1250-127b1959c497.woff2"
+ },
+ {
+  "family": "Tahoma",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "tahoma-700-1251-9233867fa8de.woff2"
+ },
+ {
+  "family": "Tahoma",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "tahoma-700-1252-03685dc75fb0.woff2"
+ },
+ {
+  "family": "Tahoma",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "tahoma-700-1253-51562a8bf29d.woff2"
+ },
+ {
+  "family": "Tahoma",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "tahoma-700-1254-f0758b42d6f9.woff2"
+ },
+ {
+  "family": "Tahoma",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "tahoma-700-1255-d10e9d088772.woff2"
+ },
+ {
+  "family": "Tahoma",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "tahoma-700-1256-00812d0c0892.woff2"
+ },
+ {
+  "family": "Tahoma",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "tahoma-700-1257-9f127a45a94a.woff2"
+ },
+ {
+  "family": "Tahoma",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "tahoma-700-1258-52295b005637.woff2"
+ },
+ {
+  "family": "Times New Roman",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 874,
+  "file": "times-new-roman-400-874-a49ccc35ac9d.woff2"
+ },
+ {
+  "family": "Times New Roman",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "times-new-roman-400-1250-abda19ea48c7.woff2"
+ },
+ {
+  "family": "Times New Roman",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "times-new-roman-400-1251-3ad87c6aadd3.woff2"
+ },
+ {
+  "family": "Times New Roman",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "times-new-roman-400-1252-0ae7f8a6c353.woff2"
+ },
+ {
+  "family": "Times New Roman",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "times-new-roman-400-1253-41aae674990c.woff2"
+ },
+ {
+  "family": "Times New Roman",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "times-new-roman-400-1254-659697e68c5d.woff2"
+ },
+ {
+  "family": "Times New Roman",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "times-new-roman-400-1255-332a9e52d20e.woff2"
+ },
+ {
+  "family": "Times New Roman",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "times-new-roman-400-1256-08ab5360cd2e.woff2"
+ },
+ {
+  "family": "Times New Roman",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "times-new-roman-400-1257-1c7770ff8b0c.woff2"
+ },
+ {
+  "family": "Times New Roman",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "times-new-roman-400-1258-2316700f2d92.woff2"
+ },
+ {
+  "family": "Times New Roman",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 874,
+  "file": "times-new-roman-700-874-3840a733e18d.woff2"
+ },
+ {
+  "family": "Times New Roman",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "times-new-roman-700-1250-50657bdb8555.woff2"
+ },
+ {
+  "family": "Times New Roman",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "times-new-roman-700-1251-d5b2966361db.woff2"
+ },
+ {
+  "family": "Times New Roman",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "times-new-roman-700-1252-20ddb4b51dde.woff2"
+ },
+ {
+  "family": "Times New Roman",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "times-new-roman-700-1253-8d8a6392ddb1.woff2"
+ },
+ {
+  "family": "Times New Roman",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "times-new-roman-700-1254-a7ebaf35e51f.woff2"
+ },
+ {
+  "family": "Times New Roman",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "times-new-roman-700-1255-0873045622f9.woff2"
+ },
+ {
+  "family": "Times New Roman",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "times-new-roman-700-1256-f38ab8c34e02.woff2"
+ },
+ {
+  "family": "Times New Roman",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "times-new-roman-700-1257-8d8d54960d9e.woff2"
+ },
+ {
+  "family": "Times New Roman",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "times-new-roman-700-1258-19ebff93ff16.woff2"
+ },
+ {
+  "family": "Trebuchet MS",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 874,
+  "file": "trebuchet-ms-400-874-d38c65b3b45d.woff2"
+ },
+ {
+  "family": "Trebuchet MS",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "trebuchet-ms-400-1250-a9dd425f28d8.woff2"
+ },
+ {
+  "family": "Trebuchet MS",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "trebuchet-ms-400-1251-1a933ca76be2.woff2"
+ },
+ {
+  "family": "Trebuchet MS",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "trebuchet-ms-400-1252-7a97fcabb24c.woff2"
+ },
+ {
+  "family": "Trebuchet MS",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "trebuchet-ms-400-1253-6ed7c4a28cdf.woff2"
+ },
+ {
+  "family": "Trebuchet MS",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "trebuchet-ms-400-1254-166a1aedd08f.woff2"
+ },
+ {
+  "family": "Trebuchet MS",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "trebuchet-ms-400-1255-897ee5662faf.woff2"
+ },
+ {
+  "family": "Trebuchet MS",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "trebuchet-ms-400-1256-642744bfbfa9.woff2"
+ },
+ {
+  "family": "Trebuchet MS",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "trebuchet-ms-400-1257-8616e86bebf6.woff2"
+ },
+ {
+  "family": "Trebuchet MS",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "trebuchet-ms-400-1258-59d86029dec4.woff2"
+ },
+ {
+  "family": "Trebuchet MS",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 874,
+  "file": "trebuchet-ms-700-874-091e1f052012.woff2"
+ },
+ {
+  "family": "Trebuchet MS",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "trebuchet-ms-700-1250-7976960027c8.woff2"
+ },
+ {
+  "family": "Trebuchet MS",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "trebuchet-ms-700-1251-1f9e7e6f8319.woff2"
+ },
+ {
+  "family": "Trebuchet MS",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "trebuchet-ms-700-1252-76e77689fdfa.woff2"
+ },
+ {
+  "family": "Trebuchet MS",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "trebuchet-ms-700-1253-fb970b108ecf.woff2"
+ },
+ {
+  "family": "Trebuchet MS",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "trebuchet-ms-700-1254-5e5cfa1d606b.woff2"
+ },
+ {
+  "family": "Trebuchet MS",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "trebuchet-ms-700-1255-3c120f5eb644.woff2"
+ },
+ {
+  "family": "Trebuchet MS",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "trebuchet-ms-700-1256-64efe487ee80.woff2"
+ },
+ {
+  "family": "Trebuchet MS",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "trebuchet-ms-700-1257-82b20db48541.woff2"
+ },
+ {
+  "family": "Trebuchet MS",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "trebuchet-ms-700-1258-bb9ee394b75d.woff2"
+ },
+ {
+  "family": "Verdana",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 874,
+  "file": "verdana-400-874-067208198114.woff2"
+ },
+ {
+  "family": "Verdana",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "verdana-400-1250-34def67c61b6.woff2"
+ },
+ {
+  "family": "Verdana",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "verdana-400-1251-d31e4180fb12.woff2"
+ },
+ {
+  "family": "Verdana",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "verdana-400-1252-43d38d05dcb9.woff2"
+ },
+ {
+  "family": "Verdana",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "verdana-400-1253-39cd57e29902.woff2"
+ },
+ {
+  "family": "Verdana",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "verdana-400-1254-4d92ca36c869.woff2"
+ },
+ {
+  "family": "Verdana",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "verdana-400-1255-9ead38b9b493.woff2"
+ },
+ {
+  "family": "Verdana",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "verdana-400-1256-a51bd109e097.woff2"
+ },
+ {
+  "family": "Verdana",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "verdana-400-1257-d34ee8eb5933.woff2"
+ },
+ {
+  "family": "Verdana",
+  "weight": 400,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "verdana-400-1258-97cc700be9f8.woff2"
+ },
+ {
+  "family": "Verdana",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 874,
+  "file": "verdana-700-874-ace2420d55ec.woff2"
+ },
+ {
+  "family": "Verdana",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1250,
+  "file": "verdana-700-1250-65a076a349e8.woff2"
+ },
+ {
+  "family": "Verdana",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1251,
+  "file": "verdana-700-1251-bf4b38d39686.woff2"
+ },
+ {
+  "family": "Verdana",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1252,
+  "file": "verdana-700-1252-d2d4107623e7.woff2"
+ },
+ {
+  "family": "Verdana",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1253,
+  "file": "verdana-700-1253-6657b64bb45b.woff2"
+ },
+ {
+  "family": "Verdana",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1254,
+  "file": "verdana-700-1254-f1c847bf9ac0.woff2"
+ },
+ {
+  "family": "Verdana",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1255,
+  "file": "verdana-700-1255-6c6ccaa9dbdb.woff2"
+ },
+ {
+  "family": "Verdana",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1256,
+  "file": "verdana-700-1256-12dfb79d65d4.woff2"
+ },
+ {
+  "family": "Verdana",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1257,
+  "file": "verdana-700-1257-2c81fa49bb17.woff2"
+ },
+ {
+  "family": "Verdana",
+  "weight": 700,
+  "symbol": false,
+  "codePage": 1258,
+  "file": "verdana-700-1258-da835e3231e2.woff2"
+ },
+ {
+  "family": "Webdings",
+  "weight": 400,
+  "symbol": true,
+  "codePage": null,
+  "file": "webdings-400-0923e64f2aa8.woff2"
+ },
+ {
+  "family": "Wingdings",
+  "weight": 400,
+  "symbol": true,
+  "codePage": null,
+  "file": "wingdings-400-68266a120045.woff2"
+ }
+]

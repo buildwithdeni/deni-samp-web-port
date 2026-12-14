@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: denisamp
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: 22
+      - key: GAME_PACK_ID
+        value: denisamp-lite-v2
+      - key: ASSET_BASE_URL
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true

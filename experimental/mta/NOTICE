@@ -1,0 +1,15 @@
+The new browser MTA integration in this directory combines AGPL-3.0-only
+Neon-derived networking with GPL-3.0-only protocol/Lua components. The
+combination is provided under AGPLv3 as permitted by GPLv3 section 13.
+Existing individual notices and third-party license terms remain in effect.
+
+Neon Android transport: fe43218265d71c410df2ee52d9a10e0ba2b565d8
+https://github.com/samuk190/mta-sa-neon-android
+See vendor/neon-transport/{LICENSE,NOTICE,provenance.json}.
+
+Official MTA Lua/protocol reference: a5cc07d71da0f5076a05ae56fa142683b3f55329
+https://github.com/multitheftauto/mtasa-blue
+See vendor/mta-lua51/{LICENSE.MTA-GPL-3.0,provenance.json} and in-file Lua notices.
+
+This notice does not license the existing GTA engine, game assets or proprietary
+network modules. No matching browser engine source was supplied by these additions.

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script src="/cdn/graphics-settings.js?v=__DENISAMP_BUILD__"></script>
+<script defer src="/cdn/diagnostics.js?v=__DENISAMP_BUILD__"></script>
+<meta name="denisamp-version" content="__DENISAMP_BUILD__">
+<script defer src="/cdn/app-updates.js?v=__DENISAMP_BUILD__"></script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111010">
+<title>DeniSAMP — San Andreas Multiplayer</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700;800&family=UnifrakturCook:wght@700&display=swap');
+:root{--red:#d52b35;--paper:#f0eadc;--muted:#a49e97;--black:#111010}*{box-sizing:border-box}body{margin:0;background:var(--black);color:var(--paper);font:16px/1.4 'Barlow Condensed',Arial,sans-serif;min-height:100svh}button,input,select{font:inherit}button,a,input{-webkit-tap-highlight-color:transparent}button:focus-visible,a:focus-visible{outline:2px solid var(--paper);outline-offset:5px}header{height:80px;display:flex;align-items:center;justify-content:space-between;padding:0 5vw;border-bottom:1px solid #ffffff16}.brand{font:34px/.9 'Anton',Impact,sans-serif;letter-spacing:-1.5px;text-transform:uppercase;display:flex;align-items:baseline;gap:5px}.brand span{color:var(--red)}.brand small{font:600 10px 'Barlow Condensed',sans-serif;letter-spacing:2px;color:#aaa29b;margin-left:12px}.edition{font-size:12px;letter-spacing:2px;text-transform:uppercase;display:flex;align-items:center;gap:9px}.edition:before{content:'';width:6px;height:6px;background:var(--red)}main{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(360px,1fr);min-height:calc(100svh - 135px)}.scene{position:relative;overflow:hidden;min-height:580px;border-right:1px solid #ffffff16;background:#ccbbb0}.art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.scene:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#0c0b0bf5 0%,#0c0b0b85 25%,transparent 60%);pointer-events:none}.scene-top{position:absolute;top:28px;left:32px;right:32px;z-index:1;display:flex;justify-content:space-between;color:#191414;font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase}.scene-top span:first-child{padding-bottom:7px;border-bottom:2px solid #191414}.hero-copy{position:absolute;z-index:2;left:6%;right:5%;bottom:48px}.kicker{font-size:12px;font-weight:700;letter-spacing:4px;text-transform:uppercase;margin-bottom:13px;color:#e5dcd0}.hero-copy h1{font:700 clamp(66px,7.9vw,120px)/.88 'UnifrakturCook',Georgia,serif;letter-spacing:-3px;margin:0;color:var(--paper);text-shadow:3px 3px 0 #111,-2px -2px 0 #111,2px -2px 0 #111,-2px 2px 0 #111}.hero-copy h1 span{display:block}.hero-copy p{font-size:16px;letter-spacing:1px;margin:23px 0 0;color:#c9c0b6}.connect{display:flex;justify-content:center;align-items:center;padding:30px clamp(30px,4.5vw,80px);position:relative;background:linear-gradient(150deg,#191616,#111010 70%)}.connect-inner{width:100%;max-width:430px}.chapter{display:flex;align-items:center;gap:13px;text-transform:uppercase;font-size:12px;font-weight:700;letter-spacing:3px;color:#c43c43}.chapter:before{content:'';height:2px;width:28px;background:var(--red)}h2{font:400 clamp(38px,3.6vw,50px)/1.05 'Anton',Impact,sans-serif;text-transform:uppercase;letter-spacing:-.7px;margin:16px 0 12px}.intro{font-size:17px;line-height:1.5;color:var(--muted);max-width:330px;margin:0 0 24px}.field{margin:0 0 20px}.field-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px}label{font-size:13px;letter-spacing:1.7px;font-weight:700;text-transform:uppercase}.field-num{font-size:11px;color:#716a66;letter-spacing:1px}input,select{width:100%;min-height:52px;padding:11px 15px;border:1px solid #534b47;border-radius:0;background:#211d1c;color:var(--paper);font:500 19px 'Barlow Condensed',sans-serif;letter-spacing:.5px;outline:none;transition:border-color .15s,background .15s}input::placeholder{color:#8a7e77}input:focus{border-color:var(--paper);background:#292220}.help{color:#908780;font-size:13px;margin-top:7px}.actions{margin-top:10px;display:flex;flex-wrap:wrap;gap:14px 20px}.preset{border:0;border-bottom:1px solid #6d4a47;padding:0 0 3px;color:#c9aaa3;background:none;text-transform:uppercase;font-size:11px;letter-spacing:1.5px;cursor:pointer}.preset:hover{color:#fff;border-color:var(--red)}.submit{width:100%;display:flex;align-items:center;justify-content:space-between;min-height:62px;background:var(--red);border:1px solid #e1434b;color:#fff;padding:15px 22px;margin-top:24px;font:600 20px 'Barlow Condensed',sans-serif;letter-spacing:1.5px;cursor:pointer;text-transform:uppercase;transition:background .15s,transform .15s}.submit:hover{background:#b8212a}.submit:active{transform:translateY(1px)}.submit:disabled{opacity:.6;cursor:wait}.submit .arrow{font-size:28px;line-height:1}.error{color:#ff9292;font-size:15px;margin:10px 0 0;min-height:21px}.note{border-top:1px solid #ffffff16;padding-top:18px;margin:10px 0 0;font-size:13px;line-height:1.6;color:#8f8780}.note strong{display:block;color:#b7afa6;font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:4px}footer{display:flex;justify-content:space-between;gap:20px;align-items:center;min-height:55px;padding:14px 5vw;border-top:1px solid #ffffff16;font-size:10px;letter-spacing:1.5px;color:#8e8580;text-transform:uppercase}.cities{display:flex;gap:24px}.cities span:before{content:'+';color:var(--red);margin-right:8px}@media(min-width:1600px){.scene{min-height:800px}.hero-copy{bottom:65px}}@media(max-width:900px){main{grid-template-columns:1fr 1fr}.scene{min-height:650px}.hero-copy h1{font-size:76px}.connect{padding:40px 28px}.brand small{display:none}.scene-top{left:24px;right:24px}.scene-top span:last-child{display:none}}@media(max-width:680px){header{height:78px;padding:0 24px}.brand{font-size:28px}.edition{font-size:10px;letter-spacing:1px}main{grid-template-columns:1fr}.scene{min-height:390px;border-right:0;border-bottom:1px solid #ffffff16}.hero-copy{bottom:30px;left:24px}.hero-copy h1{font-size:79px;line-height:.85;letter-spacing:-2px}.hero-copy p{margin-top:15px;font-size:14px}.kicker{font-size:10px;margin-bottom:10px}.connect{padding:40px 24px}.connect-inner{max-width:none}h2{font-size:43px}.intro{margin-bottom:28px}.scene-top{top:20px;font-size:10px}footer{padding:20px 24px;align-items:flex-start;flex-direction:column;gap:14px}.cities{gap:16px;font-size:9px}}
+</style>
+</head>
+<body>
+<header><div class="brand">Deni<span>SAMP</span><small>San Andreas Multiplayer</small></div><div class="edition">The browser edition</div></header>
+<main>
+<section class="scene" aria-label="San Andreas city illustration">
+<svg class="art" viewBox="0 0 850 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e1d7c3"/><stop offset=".55" stop-color="#c78b7d"/><stop offset="1" stop-color="#753c3b"/></linearGradient>
+<pattern id="windows" width="24" height="30" patternUnits="userSpaceOnUse"><path d="M7 7h5v13H7z" fill="#bd9782" opacity=".45"/></pattern>
+<pattern id="grain" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 0h1v1H0zM3 4h1v1H3z" fill="#000" opacity=".08"/></pattern>
+<g id="palm"><path d="M-7 0C-12-115 2-256 22-375L31-375C14-225 13-118 11 0Z" fill="#171617" stroke="#100f10" stroke-width="3"/><g transform="translate(27 -375)" fill="#171617" stroke="#171617" stroke-width="2"><path d="M0 4C-38-61-104-55-131-10C-87-37-49-18 0 4Z"/><path d="M0 2C-72-32-128 2-135 65C-98 20-57 16 0 2Z"/><path d="M0 3C-64 12-80 60-70 102C-53 58-30 25 0 3Z"/><path d="M0 0C-18-69 23-107 63-108C31-77 14-39 0 0Z"/><path d="M0 0C39-72 106-67 136-24C78-42 44-23 0 0Z"/><path d="M0 2C73-24 128 24 131 82C96 40 52 19 0 2Z"/><path d="M0 4C61 24 74 70 66 117C44 63 22 29 0 4Z"/><path d="M0 0C-48-83-76-70-95-60C-57-50-26-21 0 0Z"/></g></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h850v900H0z"/>
+<circle cx="559" cy="259" r="137" fill="#b92c36"/>
+<g fill="none" stroke="#f1ddc2" opacity=".24"><path d="M0 130h850M0 137h850M0 382h850M0 390h850"/></g>
+<g fill="#6f6260" stroke="#655656" stroke-width="3"><path d="M0 480V380h80v100h21V299h53v181h44V358h57v122h17V233h44v247h40V334h78v146h24V285h57v195h25V373h58v107h22V333h76v147h30V401h100v79Z"/></g>
+<g fill="#363237" stroke="#1d1b20" stroke-width="4"><path d="M82 620V374h113v246M224 620V291h105v329M340 620V409h128v211M485 620V219h106v401M622 620V349h157v271"/><path d="M235 291v-20h81v20M503 219v-24h69v24M523 195v-35h29v35"/><path d="M82 374h113v246H82zM224 291h105v329H224zM340 409h128v211H340zM485 219h106v401H485zM622 349h157v271H622z" fill="url(#windows)" stroke="none"/></g>
+<g fill="#242025" stroke="#171418" stroke-width="4"><path d="M-30 641 210 557l230 103v240H-30Z"/><path d="m430 680 240-126 200 31v315H430Z"/><path d="m-20 668 230-76 210 94v214H-20Z" fill="#40363a"/><path d="m450 703 221-109 180 31v275H450Z" fill="#40363a"/><path d="M0 762h190v138H0zM53 684h50v38H53zM134 658h44v42h-44zM260 687h47v45h-47zM335 715h48v43h-48zM516 728h52v47h-52zM608 679h48v46h-48zM700 653h50v47h-50zM778 665h48v47h-48z" fill="#171519"/></g>
+<g stroke="#171519" fill="none"><path d="M-10 398Q360 515 870 420M-10 413Q360 536 870 435" stroke-width="3"/><path d="M51 900V281M38 297h62M60 330h45" stroke-width="8"/></g>
+<use href="#palm" transform="translate(708 824) scale(1.6)"/><use href="#palm" transform="translate(118 787) scale(.86) rotate(-9)"/>
+<path d="M0 839 850 787v113H0Z" fill="#141214"/>
+<path d="M0 0h850v900H0z" fill="url(#grain)"/>
+</svg>
+<div class="scene-top"><span>Welcome to the state</span><span>Est. 1992</span></div>
+<div class="hero-copy"><div class="kicker">Back to the streets.</div><h1><span>San</span><span>Andreas</span></h1><p>Same streets. New stories.</p></div>
+</section>
+<section class="connect"><div class="connect-inner"><div class="chapter">Multiplayer</div><h2>Join the game.</h2><p class="intro">Choose a server. Make yourself at home.</p>
+<form id="launch"><div class="field"><div class="field-head"><label for="server">Server address</label><span class="field-num">01</span></div><input id="server" name="server" placeholder="127.0.0.1:7777" required autocomplete="off" spellcheck="false" maxlength="260"><div class="help">IP or hostname, followed by its port.</div><div class="actions"><button class="preset" type="button" id="valrise">Use Valrise server</button><button class="preset" type="button" id="chaoscopchase">Use Chaos Cop Chase server</button></div></div>
+<div class="field"><div class="field-head"><label for="nick">Player name</label><span class="field-num">02</span></div><input id="nick" name="nick" placeholder="Your_Name" required autocomplete="nickname" spellcheck="false" minlength="3" maxlength="24"><div class="help">Your existing server nickname.</div></div>
+<div class="field"><div class="field-head"><label for="version">Client version</label><span class="field-num">03</span></div><select id="version" name="version"><option value="dl">SA-MP 0.3.DL · Custom models</option><option value="037">SA-MP 0.3.7 · R5 compatibility</option></select></div>
+<details id="graphics-settings" style="border-top:1px solid #534b47;padding-top:18px;margin-top:18px"><summary style="cursor:pointer;font-size:18px">Resolution &amp; graphics settings</summary>
+<p class="help">Choose performance or sharper graphics. Automatic uses settings suited to your device.</p>
+<div class="field"><label for="graphics-quality">Graphics quality</label><select id="graphics-quality" name="graphics-quality"><option value="auto">Automatic · Recommended</option><option value="low">Low · Better performance</option><option value="high">High · More detail</option></select></div>
+<div class="field"><label for="graphics-resolution">Render resolution</label><select id="graphics-resolution" name="graphics-resolution"><option value="auto">Automatic · Recommended</option><option value="160000">Minimum · Lowest resolution</option><option value="320000">Extra low · Best stability</option><option value="480000">Low · Better performance</option><option value="750000">Medium · Balanced</option><option value="1500000">High · Sharper image</option></select></div>
+<div class="field"><label for="graphics-fps">FPS limit</label><select id="graphics-fps" name="graphics-fps"><option value="auto">Automatic · 30 on phones</option><option value="30">30 FPS</option><option value="60">60 FPS</option><option value="120">120 FPS</option></select></div>
+<div class="field"><label for="graphics-runtime">Game runtime</label><select id="graphics-runtime" name="graphics-runtime"><option value="auto">Automatic</option><option value="compatibility">Compatibility · Alternate runtime</option><option value="diagnostic">Diagnostic · Record freeze activity</option></select><p class="help">Compatibility uses the alternate runtime. Diagnostic records recent engine activity on this device and may reduce performance. Start a new game to apply changes.</p></div>
+<button class="preset" type="button">Reset to automatic</button><p class="help" role="status" aria-live="polite">Changes apply on your next launch.</p></details>
+<details style="border-top:1px solid #534b47;padding-top:18px;margin-top:18px"><summary style="cursor:pointer;font-size:18px">Troubleshooting</summary><p class="help">After a crash or restart, copy the saved diagnostic report and share it in this chat. It includes browser details, settings and recent errors.</p><button type="button" class="preset" data-copy-diagnostics>Copy diagnostics</button><p class="help" data-diagnostics-status role="status" aria-live="polite"></p></details>
+<button class="submit" id="start" type="submit"><span>PLAY SAN ANDREAS</span><span class="arrow" aria-hidden="true">→</span></button><p id="error" class="error" role="status" aria-live="polite"></p><p class="note"><strong>First time in the city?</strong>Game files download on your first visit and stay cached for the next one. Keep the tab open while they load.</p></form>
+</div></section>
+</main>
+<footer><div class="cities"><span>Los Santos</span><span>San Fierro</span><span>Las Venturas</span></div><span>Independent fan project · Not affiliated with Rockstar Games</span></footer>
+<script>
+const server=document.querySelector('#server'),nick=document.querySelector('#nick'),version=document.querySelector('#version'),error=document.querySelector('#error'),start=document.querySelector('#start');
+try {const saved=JSON.parse(localStorage.getItem('denisamp.launch')||'{}');version.value=saved.version==='037'?'037':'dl';server.value=saved.server||'rp.valrisegaming.com:7777';nick.value=saved.nick||'Nelson_Gamino';}catch {server.value='rp.valrisegaming.com:7777';nick.value='Nelson_Gamino';}
+addEventListener('pageshow',()=>{start.disabled=false;start.firstElementChild.textContent='PLAY SAN ANDREAS';});
+document.querySelector('#valrise').onclick=()=>{server.value='rp.valrisegaming.com:7777';version.value='dl';server.focus();};
+document.querySelector('#chaoscopchase').onclick=()=>{server.value='play.chaoscopchase.net:7777';version.value='037';server.focus();};
+document.querySelector('#launch').onsubmit = async event => {
+  event.preventDefault();
+  const input = { server: server.value.trim(), nick: nick.value.trim(), version: version.value };
+  error.textContent = '';
+  start.disabled = true;
+  start.firstElementChild.textContent = 'CONNECTING…';
+  try {
+    const response = await fetch('/api/launch', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(input)
+    });
+    const result = await response.json();
+    if (!response.ok) throw Error(result.error || 'Could not start the game.');
+    try { localStorage.setItem('denisamp.launch', JSON.stringify(input)); } catch {}
+    const target = new URL(result.url, location.origin);
+    target.searchParams.set('dl', input.version === '037' ? '0' : '1');
+    globalThis.deniGraphics.apply(target);
+    location.assign(target.href);
+  } catch (e) {
+    error.textContent = e.message;
+    start.disabled = false;
+    start.firstElementChild.textContent = 'PLAY SAN ANDREAS';
+  }
+};
+</script></body></html>

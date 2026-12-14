@@ -1,0 +1,11 @@
+{
+  "function": "rw::Geometry::buildMeshes()",
+  "function_index": 1436,
+  "change": "Clear Geometry::TRISTRIP after native guard; use existing triangle-list rebuilding path instead of strip conversion/verify exit.",
+  "before_sha256": "d30efe83e3cfc01f537155c5e3f55e703b183f0e0f1a4f394293cf7b79c8cf0c",
+  "after_sha256": "add62abfe961e9b6977c7fa694ad40d394a2b2ec98d245609cc1813c84990987",
+  "backup": "client.before-mesh-fallback.wasm",
+  "inserted_bytes": 13,
+  "destination_offset": 10744155,
+  "backup_location": "/Users/denielhysenaj/Documents/BWD/Archives/denisamp-originals-20261202/client.before-mesh-fallback.wasm"
+}

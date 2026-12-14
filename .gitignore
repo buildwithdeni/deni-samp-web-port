@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Runtime artwork cache (rebuilt automatically, ~370 MB)
+cache/
+
+# Logs
+*.log
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Env / Vercel
+.env*
+.vercel
+
+# Local game data and font mirror (rebuild/deploy separately)
+public/packs/
+public/fonts/
+*.part
+
+# Python tooling cache
+__pycache__/

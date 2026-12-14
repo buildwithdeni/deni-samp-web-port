@@ -1,0 +1,44 @@
+/* Plain game HUD text; no badge or card. */
+#local-game-fps {
+  position: fixed;
+  top: calc(env(safe-area-inset-top, 0px) + 54px);
+  right: calc(env(safe-area-inset-right, 0px) + 18px);
+  z-index: 2147483647;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #fff;
+  font: 500 14px/1.2 Arial, Helvetica, sans-serif;
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 1px 2px #000;
+  pointer-events: none;
+}
+#local-game-fps[hidden] { display: none !important; }
+body:not(.running) #local-game-fps { display: none; }
+/* Supplements the canvas-drawn pause/settings screen, only while Esc is open. */
+#local-display-settings {
+  display: none;
+  position: fixed;
+  right: max(28px, env(safe-area-inset-right));
+  bottom: max(28px, env(safe-area-inset-bottom));
+  z-index: 2147483646;
+  color: #fff;
+  font: 500 16px/1.3 Arial, Helvetica, sans-serif;
+  text-shadow: 0 1px 2px #000;
+  cursor: auto;
+}
+body.game-menu #local-display-settings { display: block; }
+#local-display-settings label { display: flex; align-items: center; gap: 24px; cursor: pointer; padding: 10px 0; }
+#local-display-settings input { width: 17px; height: 17px; margin: 0; accent-color: #df5555; cursor: pointer; }
+#local-display-settings input:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+#bar button { background: #171315d9; color: #e7dedf; border-color: #ffffff30; }
+#bar button:hover, #bar #play:hover { color: #fff; border-color: #df5555; }
+#bar #logs { color: #efaaaa; background: #32191ed9; border-color: #a8475266; }
+#bar #play { color: #ec7474; border-color: #df555580; }
+#log { background: #130f12e8; color: #eee7e8; }
+#boot { --boot-from: #e45b5b; --boot-to: #a9323b; background: #141214 !important; }
+#boot .shade { background: linear-gradient(125deg, #141214, #251719) !important; }
+#boot .bar i { background: #df5555 !important; }

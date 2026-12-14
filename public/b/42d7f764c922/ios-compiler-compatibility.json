@@ -1,0 +1,87 @@
+{
+  "source": "client_asyncify.wasm",
+  "output": "client_asyncify_ios.wasm",
+  "source_sha256": "3e212c2d6957acc6d1116c8c67d8e5b0c82d5c3e9f8d7e982ce82db6fbdf08b2",
+  "output_sha256": "a88092d478a6d56a782e416af7965481140cece5c74457ccac29cc430ceb173b",
+  "reference": "https://bugs.webkit.org/show_bug.cgi?id=304810#c11",
+  "changes": [
+    {
+      "defined_function": 1615,
+      "before_bytes": 104739,
+      "after_bytes": 180000,
+      "instruction_offset": 9
+    },
+    {
+      "defined_function": 2165,
+      "before_bytes": 60598,
+      "after_bytes": 180000,
+      "instruction_offset": 1
+    },
+    {
+      "defined_function": 2272,
+      "before_bytes": 147098,
+      "after_bytes": 180000,
+      "instruction_offset": 9
+    },
+    {
+      "defined_function": 3416,
+      "before_bytes": 73970,
+      "after_bytes": 180000,
+      "instruction_offset": 9
+    },
+    {
+      "defined_function": 3540,
+      "before_bytes": 55924,
+      "after_bytes": 180000,
+      "instruction_offset": 9
+    },
+    {
+      "defined_function": 3961,
+      "before_bytes": 48489,
+      "after_bytes": 180000,
+      "instruction_offset": 9
+    },
+    {
+      "defined_function": 4110,
+      "before_bytes": 58062,
+      "after_bytes": 180000,
+      "instruction_offset": 9
+    },
+    {
+      "defined_function": 4116,
+      "before_bytes": 43633,
+      "after_bytes": 180000,
+      "instruction_offset": 9
+    },
+    {
+      "defined_function": 4195,
+      "before_bytes": 45583,
+      "after_bytes": 180000,
+      "instruction_offset": 10
+    },
+    {
+      "defined_function": 4208,
+      "before_bytes": 65165,
+      "after_bytes": 180000,
+      "instruction_offset": 7
+    },
+    {
+      "defined_function": 4247,
+      "before_bytes": 41276,
+      "after_bytes": 180000,
+      "instruction_offset": 5
+    },
+    {
+      "defined_function": 6246,
+      "before_bytes": 47729,
+      "after_bytes": 180000,
+      "instruction_offset": 5
+    },
+    {
+      "defined_function": 11445,
+      "before_bytes": 142135,
+      "after_bytes": 180000,
+      "instruction_offset": 7
+    }
+  ]
+}

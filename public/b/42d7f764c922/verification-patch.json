@@ -1,0 +1,11 @@
+{
+  "function": "resamp_web::EnforceServerProofDeadline()",
+  "function_index": 1896,
+  "start": 2021563,
+  "end_exclusive": 2021823,
+  "before_sha256": "eb82fad4e96faa304557a5daa00fe37e752ec3b5bfff9ac5c3aca6af7c4e214a",
+  "after_sha256": "d30efe83e3cfc01f537155c5e3f55e703b183f0e0f1a4f394293cf7b79c8cf0c",
+  "backup": "client.before-verification-patch.wasm",
+  "change": "Local compiled client proof deadline routine returns immediately. SA-MP account login and remote server are unmodified.",
+  "backup_location": "/Users/denielhysenaj/Documents/BWD/Archives/denisamp-originals-20261202/client.before-verification-patch.wasm"
+}
