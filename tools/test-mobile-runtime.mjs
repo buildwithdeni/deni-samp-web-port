@@ -7,7 +7,7 @@ function launch(userAgent, search = '', {saved = false, blocked = false, touches
   const storage = new Map(saved ? [['denisamp.mobile.graphicsRecovery', '1']] : []);
   const context = vm.createContext({
     URL, navigator: {userAgent, maxTouchPoints: touches},
-    location: {href: `https://game.example/game?connect=51.254.178.238:7777${search}`},
+    location: {href: `https://game.example/game?connect=8.8.8.8:7777${search}`},
     history: {state: null, replaceState(_state, _title, url) { context.location.href = url; }},
     sessionStorage: {
       getItem(key) { if (blocked) throw Error('Storage unavailable'); return storage.get(key); },
@@ -25,7 +25,7 @@ for (const [ua, touches] of [['Android', 1], ['iPhone', 1], ['Macintosh', 5]]) {
   assert.equal(params.get('fpslimit'), '30');
   assert.equal(params.get('mobilequality'), '1');
   assert.equal(params.get('lowmem'), '1');
-  assert.equal(params.get('connect'), '51.254.178.238:7777');
+  assert.equal(params.get('connect'), '8.8.8.8:7777');
   assert.equal(context.deniMobileRuntime.pixelBudget, ua === 'Android' ? 750000 : 480000);
   if (ua !== 'Android') {
     assert.equal(params.get('memmax'), '384');

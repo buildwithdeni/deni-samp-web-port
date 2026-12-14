@@ -1,6 +1,0 @@
-<meta>
-    <info name="Browser MTA milestone" author="DeniSAMP" version="0.1.0" type="gamemode" />
-    <min_mta_version server="1.6.0" client="1.6.0-1.00000.0" />
-    <script src="server.lua" type="server" />
-    <script src="client.lua" type="client" cache="false" />
-</meta>

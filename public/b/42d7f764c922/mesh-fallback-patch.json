@@ -7,5 +7,5 @@
   "backup": "client.before-mesh-fallback.wasm",
   "inserted_bytes": 13,
   "destination_offset": 10744155,
-  "backup_location": "/Users/denielhysenaj/Documents/BWD/Archives/denisamp-originals-20261202/client.before-mesh-fallback.wasm"
+  "backup_location": "external-originals-archive/client.before-mesh-fallback.wasm"
 }

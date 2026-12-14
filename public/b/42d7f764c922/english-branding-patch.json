@@ -2,5 +2,5 @@
   "before_sha256": "add62abfe961e9b6977c7fa694ad40d394a2b2ec98d245609cc1813c84990987",
   "after_sha256": "bfddb7ab463a60f6f10efbe930519e4a86299f0e7be3202a7133493a301cbdc9",
   "change": "Local language-menu label and optional language file path now point to the English alias. Binary size and layout unchanged.",
-  "backup_location": "/Users/denielhysenaj/Documents/BWD/Archives/denisamp-originals-20261202"
+  "backup_location": "external-originals-archive"
 }

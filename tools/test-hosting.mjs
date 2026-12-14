@@ -29,15 +29,15 @@ await assert.rejects(resolveLaunch('s3.gta-multiplayer.cz:7777', 'Hosting_Test',
   ...wtlsPolicy, lookup: async () => { throw Error('DNS unavailable'); }
 }), /Could not resolve/);
 
-for(const address of ['127.0.0.1','10.0.0.1','172.16.0.1','192.168.1.1','169.254.169.254','100.64.0.1','224.0.0.1','::1']) assert.equal(isPublicIPv4(address),false,address);
-assert.equal(isPublicIPv4('51.254.178.238'),true);
+for(const address of ['127.0.0.1','10.0.0.1','172.16.0.1','192.0.2.1','169.254.169.254','100.64.0.1','224.0.0.1','::1']) assert.equal(isPublicIPv4(address),false,address);
+assert.equal(isPublicIPv4('8.8.8.8'),true);
 await assert.rejects(publicAddress('127.0.0.1'));
 const sessions=createRelaySessions('test-only');
-const token=sessions.issue('51.254.178.238',7777,1000);
-assert.ok(sessions.verify(token,'51.254.178.238',7777,1001));
-assert.ok(!sessions.verify(token,'51.254.178.238',7778,1001));
-assert.ok(!sessions.verify(token+'x','51.254.178.238',7777,1001));
-assert.ok(!sessions.verify(token,'51.254.178.238',7777,901001));
+const token=sessions.issue('8.8.8.8',7777,1000);
+assert.ok(sessions.verify(token,'8.8.8.8',7777,1001));
+assert.ok(!sessions.verify(token,'8.8.8.8',7778,1001));
+assert.ok(!sessions.verify(token+'x','8.8.8.8',7777,1001));
+assert.ok(!sessions.verify(token,'8.8.8.8',7777,901001));
 
 const port=19482,origin=`http://127.0.0.1:${port}`;
 const server=spawn(process.execPath,['server.mjs'],{cwd:new URL('..',import.meta.url),env:{...process.env,NODE_ENV:'production',PORT:String(port),PUBLIC_ORIGIN:origin,LEGACY_RELAY_PORT:'',ASSET_BASE_URL:'https://assets.example.com/',ALLOWED_SERVERS:'',SESSION_SECRET:'test-only',GAME_PACK_ID:'test-lite-pack'},stdio:['ignore','pipe','pipe']});
@@ -70,19 +70,19 @@ try {
   const traceMap=await fetch(origin+'/api/engine-trace-map?variant=client_asyncify');
   assert.equal(traceMap.status,200);assert.ok(Object.keys((await traceMap.json()).names).length>=20);
   assert.equal((await fetch(origin+'/api/engine-trace-map?variant=../../server')).status,400);
-  const tracedClient=await fetch(origin+'/cdn/b/42d7f764c922/client_asyncify.wasm?server=51.254.178.238:7777&trace=1');
+  const tracedClient=await fetch(origin+'/cdn/b/42d7f764c922/client_asyncify.wasm?server=8.8.8.8:7777&trace=1');
   assert.equal(tracedClient.status,200);
   const tracedBytes=Buffer.from(await tracedClient.arrayBuffer());
   await WebAssembly.compile(tracedBytes);
-  assert.ok(tracedBytes.includes(Buffer.from('51.254.178.238:7777,')),'Trace response must preserve the selected server');
+  assert.ok(tracedBytes.includes(Buffer.from('8.8.8.8:7777,')),'Trace response must preserve the selected server');
   const launch=async(serverAddress,requestOrigin=origin)=>fetch(origin+'/api/launch',{method:'POST',headers:{'Content-Type':'application/json',Origin:requestOrigin},body:JSON.stringify({server:serverAddress,nick:'Hosting_Test',version:'dl'})});
   assert.equal((await launch('127.0.0.1:7777')).status,400);
-  assert.equal((await launch('51.254.178.238:7777','https://unrelated.example')).status,403);
-  const response=await launch('51.254.178.238:7777');assert.equal(response.status,200);
+  assert.equal((await launch('8.8.8.8:7777','https://unrelated.example')).status,403);
+  const response=await launch('8.8.8.8:7777');assert.equal(response.status,200);
   const alternate=await launch('54.36.85.9:7778');assert.equal(alternate.status,200,'Any public IPv4 and port should be accepted without ALLOWED_SERVERS');
   const body=await response.json();assert.equal(new URL(body.url,origin).searchParams.get('relay'),origin.replace('http:','ws:')+'/relay');
   const cookie=response.headers.get('set-cookie').split(';')[0];assert.match(response.headers.get('set-cookie'),/HttpOnly; SameSite=Strict/);
-  const route='/relay?host=51.254.178.238&port=7777';
+  const route='/relay?host=8.8.8.8&port=7777';
   assert.equal(await rejectedSocket(route,{Origin:origin}),403);
   assert.equal(await rejectedSocket(route,{Origin:'https://unrelated.example',Cookie:cookie}),403);
   assert.equal(await rejectedSocket(route+'&proto=tcp',{Origin:origin,Cookie:cookie}),403);

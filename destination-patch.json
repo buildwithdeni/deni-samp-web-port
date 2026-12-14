@@ -3,8 +3,8 @@
   "patched_sha256": "eb82fad4e96faa304557a5daa00fe37e752ec3b5bfff9ac5c3aca6af7c4e214a",
   "offset": 10744142,
   "length": 35,
-  "old": "31.59.58.187:7777,31.59.58.187:8888",
-  "new": "51.254.178.238:7777,               ",
+  "old": "[embedded upstream destination]",
+  "new": "[player-selected destination]",
   "changed_bytes": 31,
   "server_proof_modified": false
 }

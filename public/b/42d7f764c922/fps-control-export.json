@@ -6,7 +6,7 @@
     "export": "denisamp_set_fps",
     "before_sha256": "bfddb7ab463a60f6f10efbe930519e4a86299f0e7be3202a7133493a301cbdc9",
     "after_sha256": "140b2d199b5062a49210d76197e4ed0dbecf0d036bc9f7ba205b39e8a601f9ab",
-    "backup": "/Users/denielhysenaj/Documents/BWD/Archives/denisamp-fps-export-20261202/client.wasm",
+    "backup": "external-fps-archive/client.wasm",
     "change": "Add export only; retain all function bodies unchanged.",
     "save_function_index": 78
   },
@@ -17,7 +17,7 @@
     "export": "denisamp_set_fps",
     "before_sha256": "e043692ab4cc35cb9b7fcf2ed68de03f6696a5a1adb2e66163eec2f2e61ed17d",
     "after_sha256": "3e212c2d6957acc6d1116c8c67d8e5b0c82d5c3e9f8d7e982ce82db6fbdf08b2",
-    "backup": "/Users/denielhysenaj/Documents/BWD/Archives/denisamp-fps-export-20261202/client_asyncify.wasm",
+    "backup": "external-fps-archive/client_asyncify.wasm",
     "change": "Add export only; retain all function bodies unchanged.",
     "save_function_index": 78
   }

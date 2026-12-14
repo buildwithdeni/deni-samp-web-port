@@ -10,7 +10,7 @@ source=source.replace("p=Path(__file__).resolve().parent.parent / 'public/b/42d7
 exec(source)
 expected='051fea0b207af317645febebb88d3c9ee59df9c36556afb746c669beaab1a5dc'
 assert hashlib.sha256(b).hexdigest()==expected,'Unexpected fallback build'
-archive=Path.home()/'Documents/BWD/Archives/denisamp-originals-20261202'
+archive=Path.home()/'Documents/denisamp-originals-archive'
 archive.mkdir(parents=True,exist_ok=True)
 backup=archive/'client_asyncify.before-desktop-parity.wasm'
 assert not backup.exists(),'Backup already exists'

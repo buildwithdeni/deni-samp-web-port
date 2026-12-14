@@ -11,7 +11,6 @@ const LIMIT=64*1024*1024;
 export function artworkUrl(value) {
   const url=new URL(value);
   if(!['http:','https:'].includes(url.protocol)||!url.hostname||url.username||url.password||!/\.(dff|txd)$/i.test(url.pathname))throw Error('Unsupported artwork URL');
-  if(url.hostname==='static.valrisegaming.com'&&url.pathname.startsWith('/SAMP-RP/game/models/'))url.protocol='http:';
   return url;
 }
 export function createArtworkHandler(cacheDir,log=console.log,{publicOnly=false,maxDownloads=8}={}) {

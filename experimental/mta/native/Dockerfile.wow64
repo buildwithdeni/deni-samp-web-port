@@ -1,9 +1,0 @@
-FROM --platform=linux/386 websa-mta-native-probe:local AS probe
-FROM archlinux:base
-ENV WINEDEBUG=-all WINEARCH=win64 WINEPREFIX=/tmp/websa-wine
-# QEMU user emulation cannot implement the package downloader's guest seccomp
-# filter. This is limited to package installation inside the build container;
-# runtime probes retain Docker's default seccomp, no capabilities and no network.
-RUN sed -i '/^\[options\]/a DisableSandbox' /etc/pacman.conf && pacman -Syu --noconfirm --needed wine xorg-server-xvfb xorg-xauth alsa-lib && pacman -Scc --noconfirm
-COPY --from=probe /module-probe.exe /module-probe.exe
-ENTRYPOINT ["xvfb-run", "-a", "wine", "/module-probe.exe"]

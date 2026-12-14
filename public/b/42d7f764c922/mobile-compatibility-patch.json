@@ -1,7 +1,7 @@
 {
   "before_sha256": "051fea0b207af317645febebb88d3c9ee59df9c36556afb746c669beaab1a5dc",
   "after_sha256": "e043692ab4cc35cb9b7fcf2ed68de03f6696a5a1adb2e66163eec2f2e61ed17d",
-  "backup_location": "/Users/denielhysenaj/Documents/BWD/Archives/denisamp-originals-20261202/client_asyncify.before-desktop-parity.wasm",
+  "backup_location": "external-originals-archive/client_asyncify.before-desktop-parity.wasm",
   "changes": [
     {
       "function": "resamp_web::EnforceServerProofDeadline()",

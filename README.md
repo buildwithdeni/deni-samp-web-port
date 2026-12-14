@@ -6,9 +6,9 @@ A local browser launcher for San Andreas multiplayer, with a server picker, Engl
 
 Run `npm start`, then open http://127.0.0.1:4182/ in a Chromium browser with WebAssembly JSPI support. The HTTP server listens on 4182 and the multiplayer/artwork relay on 8102. Both listen on the local network so another device on the same Wi-Fi can connect.
 
-For phone testing on this network, open http://192.168.100.67:4182/ while your Mac and phone share the same Wi-Fi. Asset paths and relay URLs follow the address used to open the launcher. Full phone gameplay may require HTTPS and depends on browser WebAssembly support.
+For phone testing, open the launcher using this computer’s local network address while both devices share the same Wi-Fi. Asset paths and relay URLs follow the address used to open the launcher. Full phone gameplay may require HTTPS and depends on browser WebAssembly support.
 
-Choose a server address, nickname, and client protocol. The launcher remembers your last entries. Use **0.3.DL** for servers with custom model downloads, including Valrise; **0.3.7** uses the built-in R5 mode, tested through WTLS's spawn screen. Strict R4 requirements and required Windows plugins are not covered by this selector.
+Choose a server address, nickname, and client protocol. The launcher remembers your last entries. Use **0.3.DL** for servers with custom model downloads; **0.3.7** uses the built-in R5 mode, tested through WTLS's spawn screen. Strict R4 requirements and required Windows plugins are not covered by this selector.
 
 ## Local files
 
@@ -41,7 +41,7 @@ Original binaries and previous diagnostics are archived outside this working dir
 
 For a desktop gameplay freeze, select **Resolution & graphics settings → Game runtime → Compatibility** before starting a new game. This forces the existing Asyncify engine even on browsers supporting JSPI. It is a diagnostic alternative, not a confirmed fix for native engine hangs. The preference persists and graphics changes during gameplay preserve it. Return to Automatic to restore browser-based engine selection. Diagnostic reports record the selected runtime and the `asyncify` launch parameter.
 
-Valrise's `sdseb11.dff` URL returns 404. Its Windows vehicle plugin does not run in this browser; the server permits standard vehicle models. Some CEF integration is incomplete. This is an experimental browser client, and successful connection does not establish full compatibility with every server feature.
+Some servers may use unsupported custom assets or Windows plugins. Some CEF integration is incomplete. This is an experimental browser client, and successful connection does not establish full compatibility with every server feature.
 
 The English-only/local-asset build completed a browser smoke test at 130 FPS after loading the world. The test used a local unused game-server port to avoid joining or changing a live account.
 
@@ -51,7 +51,7 @@ Both `client.wasm` and `client_asyncify.wasm` responses now receive the selected
 
 The fallback engine now also carries the existing desktop local connection-deadline compatibility behavior and triangle-list mesh workaround. The original fallback is archived outside the project, with hashes and changes recorded in `mobile-compatibility-patch.json`. Run `node tools/test-client-destinations.mjs` while the local server is running to verify both runtime responses. Set `DENISAMP_TEST_ORIGIN` to the LAN origin to run the same checks through the network address.
 
-A forced-Asyncify desktop browser test reached Valrise’s registration screen and remained connected beyond its previous verification deadline, rendering at approximately 238 FPS. No account was registered during the test. A phone-specific gameplay test remains necessary. Close existing mobile game tabs before reopening the launcher to load the updated runtime.
+A forced-Asyncify desktop browser test remained connected beyond its previous verification deadline, rendering at approximately 238 FPS. No account was registered during the test. A phone-specific gameplay test remains necessary. Close existing mobile game tabs before reopening the launcher to load the updated runtime.
 
 ## Cloudflare R2 and Render
 
@@ -65,7 +65,7 @@ Run `node tools/test-hosting.mjs` to check production launch authorization, orig
 
 Phone launches default to low-memory/mobile quality mode, 30 FPS, and a 750,000-pixel render budget. After a WebGL context loss, the next manual reload uses a 480,000-pixel budget for that tab. Explicit launch quality/FPS options remain supported. Graphics loss displays a recovery message instead of automatically reloading mobile sessions. A phone browser can still discard a page under memory pressure; these changes reduce load but require testing on the affected phone.
 
-The launcher includes a Valrise (0.3.DL) shortcut. Enter other enabled destinations, such as `play.solsroleplay.com:7778`, in the server address field. Hosted game packets originate from Render's relay IP, not each player's IP. A server's VPN/proxy rejection requires approval from that server's operators or a local relay using the player's connection; changing the client protocol does not change the source IP. Running this installation locally provides such a relay on a computer. A phone webpage cannot run the Node/UDP relay itself.
+Enter the public game server address and port in the server address field. Hosted game packets originate from Render's relay IP, not each player's IP. A server's VPN/proxy rejection requires approval from that server's operators or a local relay using the player's connection; changing the client protocol does not change the source IP. Running this installation locally provides such a relay on a computer. A phone webpage cannot run the Node/UDP relay itself.
 
 Run `node tools/test-mobile-runtime.mjs` to check mobile defaults and graphics-loss recovery without joining a game server.
 
@@ -113,13 +113,13 @@ A captured hard-freeze trace repeatedly entered `CPhysical::ProcessCollisionSect
 
 The change is applied to validated response bytes in memory, retaining stored binaries, function indices, imports, exports, destination selection and the existing iOS compiler workaround. `node tools/test-collision-bounds.mjs` exercises valid, overflow and oversized extents against the exact inserted guards and validates all three real engines, with and without diagnostic instrumentation. `node tools/test-engine-trace-runtime.mjs` stress-tests a million trace calls for bounded storage and consistent worker snapshots.
 
-Asyncify continuation recovery now also checks the remaining scan rectangle after a suspended sector call returns to normal execution, in both collision callers. Rewind bypasses the original entry-only guard; a regression harness reproduced an unbounded scan with invalid restored bounds in the actual compiled `CheckCollision` body. The additional checks wait until rewind completes, then use the existing cleanup branch. `node tools/test-collision-resume.mjs` executes real engine bodies from all three variants, verifies valid fresh/resumed scans, and confirms malformed continuations stop after their pending sector call. This contains the reproduced continuation failure; a Valrise account-login test is still needed to establish whether it resolves a particular live freeze.
+Asyncify continuation recovery now also checks the remaining scan rectangle after a suspended sector call returns to normal execution, in both collision callers. Rewind bypasses the original entry-only guard; a regression harness reproduced an unbounded scan with invalid restored bounds in the actual compiled `CheckCollision` body. The additional checks wait until rewind completes, then use the existing cleanup branch. `node tools/test-collision-resume.mjs` executes real engine bodies from all three variants, verifies valid fresh/resumed scans, and confirms malformed continuations stop after their pending sector call. This contains the reproduced continuation failure; an account-login test is still needed to establish whether it resolves a particular live freeze.
 
 ## Collision substep counter recovery
 
 A December 4 live login freeze on release `4dca167` recorded 230 million entries into `CPhysical::ProcessCollisionSectorList(int, int)` while frames stopped. The rectangle guards were already deployed. A separate reproducible defect exists in `CPhysical::ProcessCollision()`: its retry counter is masked to eight bits, but its virtual step-count callback returns a full unsigned integer. The original ped callback produces 260 steps for a velocity component of 52 at timestep 1; the retry loop then wraps forever, including when each collision rectangle is valid.
 
-Hosted WASM responses now check the full incremented counter and stop at 255 before wrapping. Counts 0–255 retain their existing behavior. The backedge check also covers restored Asyncify counters. Larger counts run at most 254 intermediate substeps before the existing final movement/cleanup; they may receive less collision subdivision than requested. Stored binaries, imports, exports, and ordinary sector bounds are preserved. This reproduces and fixes an infinite loop consistent with the live trace; a fresh Valrise account-login session is still required to confirm that this specific recurrence is resolved.
+Hosted WASM responses now check the full incremented counter and stop at 255 before wrapping. Counts 0–255 retain their existing behavior. The backedge check also covers restored Asyncify counters. Larger counts run at most 254 intermediate substeps before the existing final movement/cleanup; they may receive less collision subdivision than requested. Stored binaries, imports, exports, and ordinary sector bounds are preserved. This reproduces and fixes an infinite loop consistent with the live trace; a fresh account-login session is still required to confirm that this specific recurrence is resolved.
 
 `node tools/test-collision-steps.mjs` executes the original compiled ped callback and loop predicates from all three engines, reproduces the original hang, compares every step count through 255, checks overflowing/restored counters, and compiles the combined bounds, substep, and diagnostic patches.
 

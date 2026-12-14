@@ -40,7 +40,7 @@
 <div class="hero-copy"><div class="kicker">Back to the streets.</div><h1><span>San</span><span>Andreas</span></h1><p>Same streets. New stories.</p></div>
 </section>
 <section class="connect"><div class="connect-inner"><div class="chapter">Multiplayer</div><h2>Join the game.</h2><p class="intro">Choose a server. Make yourself at home.</p>
-<form id="launch"><div class="field"><div class="field-head"><label for="server">Server address</label><span class="field-num">01</span></div><input id="server" name="server" placeholder="127.0.0.1:7777" required autocomplete="off" spellcheck="false" maxlength="260"><div class="help">IP or hostname, followed by its port.</div><div class="actions"><button class="preset" type="button" id="valrise">Use Valrise server</button><button class="preset" type="button" id="chaoscopchase">Use Chaos Cop Chase server</button></div></div>
+<form id="launch"><div class="field"><div class="field-head"><label for="server">Server address</label><span class="field-num">01</span></div><input id="server" name="server" placeholder="127.0.0.1:7777" required autocomplete="off" spellcheck="false" maxlength="260"><div class="help">IP or hostname, followed by its port.</div></div>
 <div class="field"><div class="field-head"><label for="nick">Player name</label><span class="field-num">02</span></div><input id="nick" name="nick" placeholder="Your_Name" required autocomplete="nickname" spellcheck="false" minlength="3" maxlength="24"><div class="help">Your existing server nickname.</div></div>
 <div class="field"><div class="field-head"><label for="version">Client version</label><span class="field-num">03</span></div><select id="version" name="version"><option value="dl">SA-MP 0.3.DL · Custom models</option><option value="037">SA-MP 0.3.7 · R5 compatibility</option></select></div>
 <details id="graphics-settings" style="border-top:1px solid #534b47;padding-top:18px;margin-top:18px"><summary style="cursor:pointer;font-size:18px">Resolution &amp; graphics settings</summary>
@@ -57,10 +57,8 @@
 <footer><div class="cities"><span>Los Santos</span><span>San Fierro</span><span>Las Venturas</span></div><span>Independent fan project · Not affiliated with Rockstar Games</span></footer>
 <script>
 const server=document.querySelector('#server'),nick=document.querySelector('#nick'),version=document.querySelector('#version'),error=document.querySelector('#error'),start=document.querySelector('#start');
-try {const saved=JSON.parse(localStorage.getItem('denisamp.launch')||'{}');version.value=saved.version==='037'?'037':'dl';server.value=saved.server||'rp.valrisegaming.com:7777';nick.value=saved.nick||'Nelson_Gamino';}catch {server.value='rp.valrisegaming.com:7777';nick.value='Nelson_Gamino';}
+try {const saved=JSON.parse(localStorage.getItem('denisamp.launch')||'{}');version.value=saved.version==='037'?'037':'dl';server.value='';nick.value='';}catch {server.value='';nick.value='';}
 addEventListener('pageshow',()=>{start.disabled=false;start.firstElementChild.textContent='PLAY SAN ANDREAS';});
-document.querySelector('#valrise').onclick=()=>{server.value='rp.valrisegaming.com:7777';version.value='dl';server.focus();};
-document.querySelector('#chaoscopchase').onclick=()=>{server.value='play.chaoscopchase.net:7777';version.value='037';server.focus();};
 document.querySelector('#launch').onsubmit = async event => {
   event.preventDefault();
   const input = { server: server.value.trim(), nick: nick.value.trim(), version: version.value };
